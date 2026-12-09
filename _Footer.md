@@ -1,0 +1,1 @@
+*“Diplomacy has failed. Only wandwork remains.”* — **Battle for the Ministry (`Zee_Java_4`)** &bull; Evolved from the Java Console Simulator
