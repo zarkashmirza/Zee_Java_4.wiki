@@ -1,1 +1,3 @@
-*“Diplomacy has failed. Only wandwork remains.”* — **Battle for the Ministry (`Zee_Java_4`)** &bull; Evolved from the Java Console Simulator
+---
+
+<p align="center"><sub>© 2026 Zarkash Mirza • <strong>Battle for the Ministry</strong> — All Rights Reserved • <em>Mischief Managed</em> ⚡</sub></p>
